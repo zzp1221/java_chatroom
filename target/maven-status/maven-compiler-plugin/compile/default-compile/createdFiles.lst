@@ -1,0 +1,13 @@
+com\example\java_chatroom\controller\FriendController.class
+com\example\java_chatroom\model\User.class
+com\example\java_chatroom\Mapper\FriendMapper.class
+com\example\java_chatroom\Mapper\MessageMapper.class
+com\example\java_chatroom\model\MessageResponse.class
+com\example\java_chatroom\model\MessageSession.class
+com\example\java_chatroom\model\MessageRequest.class
+com\example\java_chatroom\JavaChatroomApplication.class
+com\example\java_chatroom\Mapper\UserMapper.class
+com\example\java_chatroom\model\Message.class
+com\example\java_chatroom\Mapper\MessageSessionMapper.class
+com\example\java_chatroom\model\Friend.class
+com\example\java_chatroom\model\MessageSessionUserItem.class
